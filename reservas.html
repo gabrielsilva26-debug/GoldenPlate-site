@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="img/Favicon.png">
+    <title>Golden Plate</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-dark">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand text-warning fw-bold" href="index.html">
+            Golden Plate
+        </a>
+
+        <!-- Botão Mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#menuNavbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="menuNavbar">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="index.html">
+                        Início
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="cardapio.html">
+                        Cardápio
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active text-warning" href="reservas.html">
+                        Reservas
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="equipe.html">
+                        Equipe
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="contato.html">
+                        Contato
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- Botão -->
+            <a href="reservas.html" class="btn btn-warning ms-3">
+                Reservar Agora
+            </a>
+
+        </div>
+
+    </div>
+</nav>
+<!-- ===================================================== -->
+<!-- BANNER RESERVAS -->
+<!-- ===================================================== -->
+
+<section class="container-fluid p-0">
+
+    <div class="position-relative">
+
+        <img src="img/Login.png"
+             class="img-fluid w-100"
+             alt="Reservas">
+
+        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+
+            <h1 class="display-4 fw-bold">
+                Reserve sua Mesa
+            </h1>
+
+            <p class="lead">
+                Garanta sua experiência gastronômica exclusiva no Golden Plate.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>  
+<!-- ===================================================== -->
+<!-- INFORMAÇÕES -->
+<!-- ===================================================== -->
+
+<section class="py-5">
+
+    <div class="container text-center">
+
+        <h2 class="fw-bold mb-3">
+            Faça sua Reserva
+        </h2>
+
+        <p class="text-muted">
+            Escolha a data, horário e quantidade de pessoas para viver uma experiência gastronômica inesquecível.
+        </p>
+
+    </div>
+
+</section>
+<!-- ===================================================== -->
+<!-- FORMULÁRIO DE RESERVA -->
+<!-- ===================================================== -->
+
+<section class="pb-5">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <form class="shadow p-4 rounded">
+
+                    <!-- Nome -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Nome Completo
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Digite seu nome">
+
+                    </div>
+
+                    <!-- E-mail -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            E-mail
+                        </label>
+
+                        <input type="email"
+                               class="form-control"
+                               placeholder="Digite seu e-mail">
+
+                    </div>
+
+                    <!-- Telefone -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Telefone
+                        </label>
+
+                        <input type="tel"
+                               class="form-control"
+                               placeholder="(00) 00000-0000">
+
+                    </div>
+
+                    <!-- Data e Horário -->
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="form-label">
+                                Data
+                            </label>
+
+                            <input type="date"
+                                   class="form-control">
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="form-label">
+                                Horário
+                            </label>
+
+                            <input type="time"
+                                   class="form-control">
+
+                        </div>
+
+                    </div>
+
+                    <!-- Pessoas -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Quantidade de Pessoas
+                        </label>
+
+                        <select class="form-select">
+
+                            <option>1 Pessoa</option>
+                            <option>2 Pessoas</option>
+                            <option>3 Pessoas</option>
+                            <option>4 Pessoas</option>
+                            <option>5 Pessoas</option>
+                            <option>6 Pessoas ou mais</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Observações -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Observações
+                        </label>
+
+                        <textarea class="form-control"
+                                  rows="4"
+                                  placeholder="Alguma observação especial?"></textarea>
+
+                    </div>
+
+                    <!-- Botão -->
+                    <div class="text-center">
+
+                        <button type="submit"
+                                class="btn btn-warning btn-lg">
+
+                            Reservar Agora
+
+                        </button>
+
+                    </div>
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================================== -->
+<!-- FAQ -->
+<!-- ===================================================== -->
+
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">
+            Perguntas Frequentes
+        </h2>
+
+        <div class="accordion" id="faqReservas">
+
+            <!-- Pergunta 1 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq1">
+
+                        Preciso reservar com antecedência?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq1"
+                     class="accordion-collapse collapse show"
+                     data-bs-parent="#faqReservas">
+
+                    <div class="accordion-body">
+
+                        Recomendamos realizar a reserva com antecedência para garantir disponibilidade.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Pergunta 2 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+
+                        Qual o horário de funcionamento?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq2"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqReservas">
+
+                    <div class="accordion-body">
+
+                        Funcionamos todos os dias das 18h às 23h.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Pergunta 3 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+
+                        Posso realizar eventos privados?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq3"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqReservas">
+
+                    <div class="accordion-body">
+
+                        Sim. Entre em contato conosco para verificar disponibilidade e condições.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================================== -->
+<!-- CTA -->
+<!-- ===================================================== -->
+
+<section class="bg-dark text-white text-center py-5">
+
+    <div class="container">
+
+        <h2 class="fw-bold mb-3">
+            Estamos esperando por você
+        </h2>
+
+        <p class="mb-4">
+            Uma experiência gastronômica inesquecível começa com uma reserva.
+        </p>
+
+        <a href="contato.html"
+           class="btn btn-warning btn-lg">
+
+            Entrar em Contato
+
+        </a>
+
+    </div>
+
+</section> 
+<!-- Rodapé -->
+<footer class="bg-dark text-light py-5">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Empresa -->
+            <div class="col-md-3 mb-4">
+
+                <h3 class="text-warning">
+                    Golden Plate
+                </h3>
+
+                <p>
+                    Mais que um restaurante,
+                    uma experiência inesquecível.
+                </p>
+
+            </div>
+
+            <!-- Navegação -->
+            <div class="col-md-3 mb-4">
+
+                <h4>Navegação</h4>
+
+                <p>
+                    <a href="index.html" class="text-light text-decoration-none">
+                        Início
+                    </a>
+                </p>
+
+                <p>
+                    <a href="cardapio.html" class="text-light text-decoration-none">
+                        Cardápio
+                    </a>
+                </p>
+
+                <p>
+                    <a href="reservas.html" class="text-light text-decoration-none">
+                        Reservas
+                    </a>
+                </p>
+
+                <p>
+                    <a href="equipe.html" class="text-light text-decoration-none">
+                        Equipe
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contato.html" class="text-light text-decoration-none">
+                        Contato
+                    </a>
+                </p>
+
+            </div>
+
+            <!-- Contato -->
+            <div class="col-md-3 mb-4">
+
+                <h4>Contato</h4>
+
+                <p>
+                    <i class="bi bi-telephone"></i>
+                    (61) 99999-9999
+                </p>
+
+                <p>
+                    <i class="bi bi-envelope"></i>
+                    contato@goldenplate.com.br
+                </p>
+
+                <p>
+                    <i class="bi bi-geo-alt"></i>
+                    Brasília - DF
+                </p>
+
+            </div>
+
+            <!-- Redes Sociais -->
+            <div class="col-md-3 mb-4">
+
+                <h4>Siga-nos</h4>
+
+                <a href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-light me-3">
+
+                    <i class="bi bi-instagram fs-4"></i>
+
+                </a>
+
+                <a href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-light me-3">
+
+                    <i class="bi bi-facebook fs-4"></i>
+
+                </a>
+
+                <a href="https://web.whatsapp.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-light">
+
+                    <i class="bi bi-whatsapp fs-4"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center">
+
+            <p class="mb-0">
+                © 2026 Golden Plate Restaurante.
+                Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
